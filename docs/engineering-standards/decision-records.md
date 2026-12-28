@@ -57,6 +57,7 @@ from the filename — **click through for the authoritative content**, which alw
 |  | Adr 019 Period Close Is A Control Not A Lock | [`docs/architecture/adr/ADR-019-period-close-is-a-control-not-a-lock.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/architecture/adr/ADR-019-period-close-is-a-control-not-a-lock.md) |
 |  | Adr 020 Premium Gross Net Commission Split | [`docs/architecture/adr/ADR-020-premium-gross-net-commission-split.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/architecture/adr/ADR-020-premium-gross-net-commission-split.md) |
 |  | Adr 021 Claims Gl Seam | [`docs/architecture/adr/ADR-021-claims-gl-seam.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/architecture/adr/ADR-021-claims-gl-seam.md) |
+|  | Adr 022 Actuarial Reserving Ibnr | [`docs/architecture/adr/ADR-022-actuarial-reserving-ibnr.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/architecture/adr/ADR-022-actuarial-reserving-ibnr.md) |
 |  | Deploy To Dev Plan | [`docs/deploy-to-dev-plan.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/deploy-to-dev-plan.md) |
 |  | Modernization Roadmap | [`docs/modernization-roadmap.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/modernization-roadmap.md) |
 |  | Phase 0 Inventory | [`docs/phase-0-inventory.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/phase-0-inventory.md) |
@@ -109,6 +110,7 @@ from the filename — **click through for the authoritative content**, which alw
 |  | Plugins | [`docs/plugins.md`](https://github.com/andrelair-platform/minicloud-backstage/blob/main/docs/plugins.md) |
 | **minicloud-cloud** | Adr 0001 Oci Dr Second Failure Domain | [`docs/adr-0001-oci-dr-second-failure-domain.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0001-oci-dr-second-failure-domain.md) |
 |  | Adr 0002 External Heartbeat Status Page | [`docs/adr-0002-external-heartbeat-status-page.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0002-external-heartbeat-status-page.md) |
+|  | Adr 0003 S3 Cyber Recovery | [`docs/adr-0003-s3-cyber-recovery.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0003-s3-cyber-recovery.md) |
 |  | Runbook Data Lake Phase1 | [`docs/runbook-data-lake-phase1.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/runbook-data-lake-phase1.md) |
 | **minicloud-erpnext** | Catalog | [`docs/catalog.md`](https://github.com/andrelair-platform/minicloud-erpnext/blob/main/docs/catalog.md) |
 |  | Facturx | [`docs/facturx.md`](https://github.com/andrelair-platform/minicloud-erpnext/blob/main/docs/facturx.md) |
